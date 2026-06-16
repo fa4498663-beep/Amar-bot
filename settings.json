@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "AFK bot",
   "bot-account": {
-    "username": "imgonnacream",
+    "username": "jaggudada bot",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "7L_SMP_is_real.aternos.me",
-    "port": 62213,
+    "ip": "fahim8898-QxxG.aternos.me",
+    "port": 52559,
     "version": "",
     "try-creative": false
   },
@@ -45,7 +45,7 @@
     "enabled": true,
     "circle-walk": {
       "enabled": true,
-      "radius": 4,
+      "radius": 1000,
       "speed": 3000
     },
     "look-around": {
